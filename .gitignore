@@ -20,3 +20,9 @@
 # Go workspace file
 go.work
 go.work.sum
+
+.git
+.gitignore
+README.md
+.env
+*.log
